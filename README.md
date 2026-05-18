@@ -2,6 +2,7 @@
 This repository showcase my implementation of an end-to-end ETL pipeline, leveraging Google Cloud Platform(GCP) to manage and analyze weather data. This project emphasizes my capabilities in using cloud technologies and data engineering practices to handle real-world data workflows effectively.
 
 ## Project Architecture:
+<img width="1180" height="800" alt="Screenshot 2024-04-14 at 4 49 27 PM" src="https://github.com/user-attachments/assets/fb3865fe-115c-416e-860f-96ea6c3972c9" />
 
 
 ## Skills Demonstrated
