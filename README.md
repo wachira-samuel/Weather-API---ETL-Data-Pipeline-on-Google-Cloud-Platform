@@ -60,7 +60,7 @@ To execute the ETL pipeline, follow these steps:
 2. **Data Transformation and Storage**: Run `main.py` to process the extracted data. You should have an active GCP account to store data in Cloud Storage and BigQuery.
 3. **Automation**: Deploy your script on Cloud Functions and create a Cloud Scheduler job to automate the ETL process.
 
-## Orchestrtaion with Apache Airflow
+## Orchestration with Apache Airflow
 The ETL pipeline is orchestrated end-to-end using Apache Airflow, replacing manual scripts execution with fully automated, monitored and fault-tolerant workflow.
 
 ## Why Apache Airflow?
