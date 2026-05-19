@@ -12,6 +12,8 @@ This repository showcase my implementation of an end-to-end ETL pipeline, levera
   - **Cloud services**: Deployed automated ETL workflows to extract, process and store data on production using GCP services like Cloud Functions, Cloud Scheduler, Big query and Cloud Storage.
  - **Data Visualization**: Created an interactive dashboard using Looker Studio.
 
+![image](https://github.com/michailchionidis/gcp-etl-pipeline/assets/104796421/0e3ec579-2ded-4067-8266-a08bb7de4ab5)
+
 ## Technologies Used
 
   - Python 3.11,Pandas
