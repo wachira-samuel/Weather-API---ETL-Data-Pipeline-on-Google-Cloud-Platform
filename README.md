@@ -32,7 +32,7 @@ This repository showcase my implementation of an end-to-end ETL pipeline, levera
 ### Configuration
 
 1. **Clone the repository**
-  ```git clone        ```
+  ```git clone https://github.com/wachira-samuel/Weather-API---ETL-Data-Pipeline-on-Google-Cloud-Platform.git ```
 
 2. **Cretae a virtual environment** 
 ``` python3 -m venv data_venv```
