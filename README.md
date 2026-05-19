@@ -1,5 +1,5 @@
 # Weather-API-ETL Data Pipeline on Google Cloud Platform
-This repository showcase my implementation of an end-to-end ETL pipeline, leveraging Google Cloud Platform(GCP) to manage and analyze weather data. The pipeline is orchestrated using Apache Airflow, which outmates and monitors each stage of the workglow from data extraction to loading into cloud storage and BigQuery. 
+This repository showcase my implementation of an end-to-end ETL pipeline, leveraging Google Cloud Platform(GCP) to manage and analyze weather data. The pipeline is orchestrated using Apache Airflow, which automates and monitors each stage of the workflow from data extraction to loading into cloud storage and BigQuery. 
 
 ## Project Architecture:
 <img width="1180" height="800" alt="Screenshot 2024-04-14 at 4 49 27 PM" src="https://github.com/user-attachments/assets/fb3865fe-115c-416e-860f-96ea6c3972c9" />
@@ -10,7 +10,7 @@ This repository showcase my implementation of an end-to-end ETL pipeline, levera
   - **API interaction**: Automated data extraction from OpenWeather API.
   - **Data manipulation**: utilized Python and Pandas to clean and transform data.
   - **Cloud services**: Deployed automated ETL workflows to extract, process and store data on production using GCP services like Cloud Functions, Cloud Scheduler, Big query and Cloud Storage.
-  - **Pipeline Orchestrtaion**: Designed and managed DAGS(Directed Acyclic Graphs) in Apache Airflow to schedule, monitor and retry Etl tasks automatically.
+  - **Pipeline Orchestrtaion**: Designed and managed DAGS(Directed Acyclic Graphs) in Apache Airflow to schedule, monitor and retry ETL tasks automatically.
  - **Data Visualization**: Created an interactive dashboard using Looker Studio.
 
 ![image](https://github.com/michailchionidis/gcp-etl-pipeline/assets/104796421/0e3ec579-2ded-4067-8266-a08bb7de4ab5)
@@ -27,7 +27,7 @@ This repository showcase my implementation of an end-to-end ETL pipeline, levera
 - `main.py`: Contains the full code for data extraction, transformation and loading.
 - `settings.py`: used to confgure API, GCP service and dataset.
 - `requirements.txt`: List all the dependencies necessary to run `main.py`.
-- `dags/weather_etl_taskflo.py`:Apache Airflow Dag definiton that orchestrates the ETL pipeline tasks.
+- `dags/weather_etl_taskflow.py`:Apache Airflow Dag definiton that orchestrates the ETL pipeline tasks.
   
 ## Setup and Installation
 ### Prerequisites
@@ -61,7 +61,7 @@ To execute the ETL pipeline, follow these steps:
 3. **Automation**: Deploy your script on Cloud Functions and create a Cloud Scheduler job to automate the ETL process.
 
 ## Orchestrtaion with Apache Airflow
-The ETL pipeline is orchestrated end-to-end using Apache Airflow, replacing manual scripts execution with fully automated , monitored and fault-tolerant workflow.
+The ETL pipeline is orchestrated end-to-end using Apache Airflow, replacing manual scripts execution with fully automated, monitored and fault-tolerant workflow.
 
 ## Why Apache Airflow?
 While Cloud Scheduler handles simple time-based triggers, Apache Airflow provides:
@@ -156,12 +156,12 @@ The `weather_etl_taskflow` DAG contains for tasks that tun sequentially:
        airflow variables set bq_table_id "your_project.dataset.table"
    
        airflow variables set gcs_bucket_name "your_gcs_bucket"
-4. Coppy th DAG file into your Airflow DAGs folder
+4. Copy the DAG file into your Airflow DAGs folder
 
        cp dags/weather_etl_taskflow.py ~/airflow/dags/
 5. Start the Airflow Sceduler and webserver
 
-        airflow scheduler &
+        airflow scheduler 
         airflow webserver --port 8080
 6. Access the Airflow UI at `http://localhost:8080`, enable the `weather_etl_taskflow` DAG and trigger a manual run to verify all tasks pass.
 
