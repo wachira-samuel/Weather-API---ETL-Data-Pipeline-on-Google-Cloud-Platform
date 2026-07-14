@@ -1,4 +1,4 @@
-# Weather-API-ETL Data Pipeline on Google Cloud Platform
+# Weather-API Data Pipeline on Google Cloud Platform
 This repository showcase my implementation of an end-to-end ETL pipeline, leveraging Google Cloud Platform(GCP) to manage and analyze weather data. The pipeline is orchestrated using Apache Airflow, which automates and monitors each stage of the workflow from data extraction to loading into cloud storage and BigQuery. 
 
 ## Project Architecture:
