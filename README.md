@@ -73,8 +73,9 @@ While Cloud Scheduler handles simple time-based triggers, Apache Airflow provide
 ## DAG Structure
 The `weather_etl_taskflow` DAG contains for tasks that tun sequentially:
 
-    extract_weather → transform_weather → load_to_bigquery
-                                    → load_to_gcs
+    extract_weather → transform_weather → load_to_bigquery → load_to_gcs
+
+
  1. `extract_weather`   - Calls the OpenWeatherApi and retrieves raw weather data
  2. `transform_weather` - Cleans and transforms the raw data using Pandas
  3. `load_to_bigquery`  - Loads the transformed data into the BigQuery table
